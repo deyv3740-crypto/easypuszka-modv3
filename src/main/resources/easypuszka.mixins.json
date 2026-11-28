@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "pl.easypuszka.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayNetworkHandlerMixin",
+    "PlayerEntityMixin",
+    "PlayerInventoryMixin",
+    "SlotMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

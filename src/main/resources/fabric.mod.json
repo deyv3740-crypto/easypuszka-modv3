@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "easypuszka",
+  "version": "${version}",
+  "name": "EasyPuszka",
+  "description": "Komenda /puszka otwiera GUI do dawania sobie ghost puszek (cytrynowa / truskawkowa).",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.easypuszka.EasyPuszkaClient"]
+  },
+  "mixins": ["easypuszka.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
